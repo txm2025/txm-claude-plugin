@@ -1,0 +1,24 @@
+{
+  "name": "txm",
+  "displayName": "TXM",
+  "version": "1.0.0",
+  "description": "TXM for Danish construction companies: connects Claude to your TXM projects, tasks, invoices, purchasing, stock, quality and documents with your own permissions, plus TXM Atlas for Danish property data. Skills for the daily overview, reviewing invoices waiting for approval, ordering materials, reporting from site (defects and delivery notes) and checking a property before a job. Low-risk actions run at once and can be undone in TXM; everything else becomes a proposal you approve in TXM.",
+  "author": {
+    "name": "TXM ApS",
+    "email": "info@txm.dk",
+    "url": "https://txm.dk"
+  },
+  "homepage": "https://txm.dk",
+  "keywords": [
+    "construction",
+    "projects",
+    "purchasing",
+    "invoices",
+    "quality",
+    "property",
+    "denmark",
+    "bbr"
+  ],
+  "privacyPolicyUrl": "https://hub.txm.dk/privacy/",
+  "termsOfServiceUrl": "https://hub.txm.dk/terms/"
+}
